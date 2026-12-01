@@ -23,4 +23,18 @@ TASK FOR Delivery DASHBOARD
 
 paki check sa gilid kong okay gawa nyo example (/)
 
-STAFF COMMMING SOON......
+staff dasbord
+
+* Customer name
+* Barangay / address (kasama ang landmark, para madaling mahanap)
+* Phone number (may "Call" button)
+* Water charge / bayad (kung magkano)
+* Picture (ng order o ng bahay/location)
+* Status (Preparing, Out for delivery, Delivered)
+* Delivery date at orasListahan kada Barangay
+Sa "Arrive Today" menu, may tabs o folders per barangay. Halimbawa:
+   * Barangay A (5 orders)
+   * Barangay B (3 orders)
+   * Barangay C (8 orders)
+
+Notification para sa Bagong Order
